@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastelería La Frambuesa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a href="#inicio" class="marca">
+      <img src="img/logo.svg" alt="Logo" width="48" height="48">
+      <span>La Frambuesa</span>
+    </a>
+    <nav>
+      <a href="#dulce">Dulce</a>
+      <a href="#salado">Salado</a>
+      <a href="#pedido">Mi pedido</a>
+    </nav>
+    <a href="#pedido" class="carrito">Mi carrito: <span id="carrito-total">$0</span></a>
+  </header>
+
+  <main id="inicio">
+    <section class="portada">
+      <img src="img/logo.svg" alt="Una frambuesa sonriente" width="160" height="160">
+      <div>
+        <h1>¡La mejor mesa, la armás vos!</h1>
+        <p>Elegí tus productos, agregalos al carrito y mirá el total al instante.</p>
+      </div>
+    </section>
+
+    <section id="dulce">
+      <h2>Dulce</h2>
+      <div class="grilla">
+        <article class="producto">
+          <figure>
+            <img src="img/torta-cumpleanos.svg" alt="Torta de cumpleaños clásica">
+            <figcaption>Bizcochuelo, dulce de leche y crema. 1,5 kg.</figcaption>
+          </figure>
+          <h3>Torta de cumpleaños clásica</h3>
+          <p class="precio">$42.000</p>
+          <button type="button" class="btn btn-agregar" data-id="torta-cumpleanos">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/torta-personalizada.svg" alt="Torta de cumpleaños personalizada">
+            <figcaption>Con el diseño que elijas. 2 kg.</figcaption>
+          </figure>
+          <h3>Torta de cumpleaños personalizada</h3>
+          <p class="precio">$68.000</p>
+          <button type="button" class="btn btn-agregar" data-id="torta-personalizada">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/tarta-cabsha.svg" alt="Tarta Cabsha">
+            <figcaption>Masa sablée, dulce de leche y chocolate. 24 cm.</figcaption>
+          </figure>
+          <h3>Tarta Cabsha</h3>
+          <p class="precio">$26.000</p>
+          <button type="button" class="btn btn-agregar" data-id="tarta-cabsha">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/tarta-ricota.svg" alt="Tarta de ricota">
+            <figcaption>Ricota cremosa con ralladura de limón. 24 cm.</figcaption>
+          </figure>
+          <h3>Tarta de ricota</h3>
+          <p class="precio">$24.000</p>
+          <button type="button" class="btn btn-agregar" data-id="tarta-ricota">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/lemon-pie.svg" alt="Lemon pie">
+            <figcaption>Crema de limón y merengue tostado. 24 cm.</figcaption>
+          </figure>
+          <h3>Lemon pie</h3>
+          <p class="precio">$25.000</p>
+          <button type="button" class="btn btn-agregar" data-id="lemon-pie">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/tarta-frutilla.svg" alt="Tarta de frutilla">
+            <figcaption>Crema pastelera y frutillas frescas. 24 cm.</figcaption>
+          </figure>
+          <h3>Tarta de frutilla</h3>
+          <p class="precio">$28.000</p>
+          <button type="button" class="btn btn-agregar" data-id="tarta-frutilla">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/chocotorta.svg" alt="Chocotorta">
+            <figcaption>Chocolinas, dulce de leche y queso crema. 20 cm.</figcaption>
+          </figure>
+          <h3>Chocotorta</h3>
+          <p class="precio">$40.000</p>
+          <button type="button" class="btn btn-agregar" data-id="chocotorta">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/red-velvet.svg" alt="Torta Red Velvet">
+            <figcaption>Bizcocho rojo con frosting de queso crema. 20 cm.</figcaption>
+          </figure>
+          <h3>Torta Red Velvet</h3>
+          <p class="precio">$46.000</p>
+          <button type="button" class="btn btn-agregar" data-id="red-velvet">Agregar</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="salado">
+      <h2>Salado</h2>
+      <div class="grilla">
+        <article class="producto">
+          <figure>
+            <img src="img/miga-jamon-queso.svg" alt="Sándwiches de miga de jamón y queso">
+            <figcaption>Triples, por docena.</figcaption>
+          </figure>
+          <h3>Sándwiches de miga de jamón y queso</h3>
+          <p class="precio">$21.000</p>
+          <button type="button" class="btn btn-agregar" data-id="miga-jamon-queso">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/miga-queso-salame.svg" alt="Sándwiches de miga de queso y salame">
+            <figcaption>Triples, por docena.</figcaption>
+          </figure>
+          <h3>Sándwiches de miga de queso y salame</h3>
+          <p class="precio">$22.500</p>
+          <button type="button" class="btn btn-agregar" data-id="miga-queso-salame">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/chipa.svg" alt="Chipá">
+            <figcaption>Recién horneado, por ½ kg.</figcaption>
+          </figure>
+          <h3>Chipá</h3>
+          <p class="precio">$9.500</p>
+          <button type="button" class="btn btn-agregar" data-id="chipa">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/bocaditos-hojaldre.svg" alt="Bocaditos de hojaldre">
+            <figcaption>Rellenos de jamón y queso, por docena.</figcaption>
+          </figure>
+          <h3>Bocaditos de hojaldre</h3>
+          <p class="precio">$14.000</p>
+          <button type="button" class="btn btn-agregar" data-id="bocaditos-hojaldre">Agregar</button>
+        </article>
+        <article class="producto">
+          <figure>
+            <img src="img/pionono-salado.svg" alt="Pionono salado">
+            <figcaption>Jamón, queso, lechuga y tomate. 10 porciones.</figcaption>
+          </figure>
+          <h3>Pionono salado</h3>
+          <p class="precio">$18.000</p>
+          <button type="button" class="btn btn-agregar" data-id="pionono-salado">Agregar</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="pedido">
+      <h2>Mi pedido</h2>
+      <div class="pedido-columnas">
+
+        <form id="form-pedido">
+          <fieldset>
+            <legend>Hacé tu pedido</legend>
+
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" placeholder="Ej: Lucía">
+
+            <label for="producto">Producto</label>
+            <select id="producto" required>
+              <option value="">Elegí un producto</option>
+              <optgroup label="Dulce">
+                <option value="torta-cumpleanos">Torta de cumpleaños clásica ($42.000)</option>
+                <option value="torta-personalizada">Torta de cumpleaños personalizada ($68.000)</option>
+                <option value="tarta-cabsha">Tarta Cabsha ($26.000)</option>
+                <option value="tarta-ricota">Tarta de ricota ($24.000)</option>
+                <option value="lemon-pie">Lemon pie ($25.000)</option>
+                <option value="tarta-frutilla">Tarta de frutilla ($28.000)</option>
+                <option value="chocotorta">Chocotorta ($40.000)</option>
+                <option value="red-velvet">Torta Red Velvet ($46.000)</option>
+              </optgroup>
+              <optgroup label="Salado">
+                <option value="miga-jamon-queso">Sándwiches de miga de jamón y queso ($21.000)</option>
+                <option value="miga-queso-salame">Sándwiches de miga de queso y salame ($22.500)</option>
+                <option value="chipa">Chipá ($9.500)</option>
+                <option value="bocaditos-hojaldre">Bocaditos de hojaldre ($14.000)</option>
+                <option value="pionono-salado">Pionono salado ($18.000)</option>
+              </optgroup>
+            </select>
+
+            <label for="cantidad">Cantidad</label>
+            <input type="number" id="cantidad" value="1" min="1" max="20" required>
+
+            <label for="detalle">¿Cómo lo preferís? (opcional)</label>
+            <input type="text" id="detalle" placeholder="Ej: sin nueces">
+
+            <div class="opcion">
+              <input type="checkbox" id="hoy">
+              <label for="hoy">Lo necesito para hoy</label>
+            </div>
+          </fieldset>
+
+          <p id="mensaje"></p>
+
+          <div class="botones">
+            <button type="submit" class="btn btn-agregar">Agregar al pedido</button>
+            <button type="button" class="btn btn-calcular" id="btn-calcular">Calcular total</button>
+            <button type="button" class="btn btn-limpiar" id="btn-limpiar">Vaciar pedido</button>
+          </div>
+        </form>
+
+        <section id="boleta-resumen" class="boleta hide">
+          <h3>Resumen de tu compra</h3>
+          <p>Cliente: <span id="cliente">Sin nombre</span><br>Fecha: <span id="fecha"></span></p>
+          <table>
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Cant.</th>
+                <th>Precio</th>
+                <th>Subtotal</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="tabla-cuerpo"></tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">Total</td>
+                <td id="total">$0</td>
+                <td></td>
+              </tr>
+            </tfoot>
+          </table>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Pastelería La Frambuesa, Godoy Cruz, Mendoza</p>
+    <p>
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+      <a href="https://www.google.com/maps/search/Godoy+Cruz+Mendoza" target="_blank">Cómo llegar</a>
+      <a href="#inicio">Volver arriba</a>
+    </p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
