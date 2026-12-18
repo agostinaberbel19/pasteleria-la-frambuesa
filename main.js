@@ -14,8 +14,7 @@ const PRODUCTOS = {
   "pionono-salado": { nombre: "Pionono salado", precio: 18000 }
 };
 
-// ===== Variables =====
-let pedido = [];   // lista de productos que el cliente va agregando
+let pedido = []; 
 
 const form = document.getElementById("form-pedido");
 const inputNombre = document.getElementById("nombre");
@@ -27,14 +26,12 @@ const mensaje = document.getElementById("mensaje");
 const tablaCuerpo = document.getElementById("tabla-cuerpo");
 const boletaResumen = document.getElementById("boleta-resumen");
 
-// ===== Funciones de apoyo =====
 
-// Convierte 42000 en "$42.000"
 function formatearPrecio(numero) {
   return "$" + numero.toLocaleString("es-AR");
 }
 
-// Borra caracteres especiales: deja solo letras, números y espacios
+
 function cleanInputString(texto) {
   return texto.replace(/[^a-zA-Z0-9áéíóúñü\s]/gi, "").trim();
 }
@@ -49,7 +46,7 @@ function mostrarExito(texto) {
   mensaje.className = "exito";
 }
 
-// Suma el precio de todos los productos del pedido usando for...of
+
 function calcularTotal() {
   let total = 0;
   for (const item of pedido) {
@@ -58,9 +55,8 @@ function calcularTotal() {
   return total;
 }
 
-// ===== Pedido =====
 
-// Agrega un producto (si ya estaba igual, solo suma la cantidad)
+
 function agregarItem(id, cantidad, detalle = "", hoy = false) {
   const igual = pedido.find((i) => i.id === id && i.detalle === detalle && i.hoy === hoy);
   if (igual) {
@@ -71,7 +67,7 @@ function agregarItem(id, cantidad, detalle = "", hoy = false) {
   mostrarPedido();
 }
 
-// Dibuja la tabla y actualiza el total
+
 function mostrarPedido() {
   mensaje.textContent = "";
   tablaCuerpo.innerHTML = "";
@@ -98,7 +94,7 @@ function mostrarPedido() {
       <td>${formatearPrecio(producto.precio * item.cantidad)}</td>
       <td><button type="button" class="btn btn-eliminar">Eliminar</button></td>`;
 
-    // Botón Eliminar: saca este producto de la lista
+    
     fila.querySelector("button").addEventListener("click", () => {
       pedido.splice(posicion, 1);
       mostrarPedido();
@@ -110,15 +106,14 @@ function mostrarPedido() {
   const total = calcularTotal();
   const celdaTotal = document.getElementById("total");
   celdaTotal.textContent = formatearPrecio(total);
-  celdaTotal.className = total > 0 ? "positivo" : "negativo"; // verde o rojo
+  celdaTotal.className = total > 0 ? "positivo" : "negativo"; 
   document.getElementById("carrito-total").textContent = formatearPrecio(total);
 }
 
-// ===== Eventos =====
 
-// Botón "Agregar al pedido" (envío del formulario)
+//(envío del formulario)
 form.addEventListener("submit", (e) => {
-  e.preventDefault(); // evita que la página se recargue
+  e.preventDefault(); 
 
   const id = selectProducto.value;
   const cantidad = Number(inputCantidad.value);
@@ -170,13 +165,13 @@ inputNombre.addEventListener("input", () => {
   document.getElementById("cliente").textContent = cleanInputString(inputNombre.value) || "Sin nombre";
 });
 
-// Botones "Agregar" de cada producto: suman 1 unidad
+// Botones "Agregar" de cada producto
 document.querySelectorAll(".producto button").forEach((boton) => {
   boton.addEventListener("click", () => {
     agregarItem(boton.dataset.id, 1);
   });
 });
 
-// Al abrir la página: fecha de hoy y tabla vacía (oculta)
+// Al abrir la página: fecha de hoy y tabla vacía 
 document.getElementById("fecha").textContent = new Date().toLocaleDateString("es-AR");
 mostrarPedido();
